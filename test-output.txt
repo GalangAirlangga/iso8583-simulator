@@ -1,0 +1,44 @@
+=== Telegram Format Sample ===
+
+## Health check ✅
+
+• Gateway running, PID 132057, uptime 1d8h
+• Disk: 46 % | Mem: 73 %
+• Error log (5 menit): 0 file → bersih
+
+**Catatan:**
+Lanjut monitoring jam 21:00
+Error? cek ~/.hermes/logs/errors.log
+
+
+## Error Alert 🚨
+
+• TCP server gagal bind port 9001
+• Error: Address already in use
+```
+php artisan simulator:serve --port=9001
+Port 9001 already in use. Use --port=9002
+```
+||RC=05 Do Not Honor||
+
+**Catatan:**
+Fix: kill proses lama atau ganti port
+
+
+## ISO8583 Transaction
+
+• MTI: `0200` → `0210`
+• PAN: `1111111111111111`
+• Amount: `000000010000`
+• RC: `00` (Approved)
+```
+02007220000008C000001641111111111111110000000000000100000915151200123456987654321012TERM0001MERCHANT123    
+```
+
+**Catatan:**
+Profile: Echo Demo (mode=echo)
+
+
+## Escape Test (MarkdownV2)
+
+Path: /home/gengar/\.hermes/logs/errors\.log (has _underscore_ *asterisk* `code`)

@@ -1,4 +1,7 @@
 *.log
+.gradle/
+.kotlin/
+build/
 .DS_Store
 .env
 .env.backup

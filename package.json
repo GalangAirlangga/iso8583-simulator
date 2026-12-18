@@ -15,5 +15,9 @@
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.4"
+    },
+    "dependencies": {
+        "axios": "^1.20.0",
+        "formik": "^2.4.9"
     }
 }
